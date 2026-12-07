@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel | Portfólio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h2 class="logo">Gabriel</h2>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#cep">Consultar CEP</a>
+      <a href="#contato">Contato</a>
+      <button id="botaoTema">Tema escuro</button>
+    </nav>
+  </header>
+
+  <section id="inicio" class="destaque">
+    <h1 id="boasVindas">Olá, eu sou o Gabriel</h1>
+    <p>Estudante de Ciência da Computação com foco em desenvolvimento back-end.</p>
+    <p id="dataHora"></p>
+    <a href="#projetos" class="botao">Ver projetos</a>
+  </section>
+
+  <section id="projetos" class="secao">
+    <h2>Projetos</h2>
+    <div class="cartoes">
+      <div class="cartao">
+        <h3>Overlay de desempenho</h3>
+        <p>Programa em C# que mostra FPS, CPU, GPU e RAM na tela, parecido com o da Steam.</p>
+      </div>
+      <div class="cartao">
+        <h3>Compartilhamento de tela</h3>
+        <p>Aplicativo em C# que compartilha a tela usando a rede do Radmin VPN.</p>
+      </div>
+      <div class="cartao">
+        <h3>Extensão de navegador</h3>
+        <p>Extensão que converte o valor de uma moeda selecionada na página para real.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="secao sobre">
+    <h2>Sobre mim</h2>
+    <p>Estudo Ciência da Computação e gosto de trabalhar com back-end. Tenho experiência prática com C#/.NET, Clean Architecture, Docker e Git/GitHub.</p>
+    <p>
+      <button id="botaoMais">A+</button>
+      <button id="botaoMenos">A-</button>
+      <span>Tamanho do texto</span>
+    </p>
+  </section>
+
+  <section id="cep" class="secao">
+    <h2>Consulta de CEP</h2>
+    <p>Digite um CEP para buscar o endereço usando a API pública ViaCEP.</p>
+
+    <form id="formCep" class="form-cep">
+      <input type="text" id="campoCep" placeholder="Ex.: 01001000" maxlength="9">
+      <button type="submit" id="botaoCep">Consultar</button>
+    </form>
+
+    <p id="carregando" class="carregando" hidden>Carregando...</p>
+    <p id="mensagemCep"></p>
+
+    <div id="resultadoCep" class="resultado" hidden>
+      <h3>Endereço encontrado</h3>
+      <p><strong>CEP:</strong> <span id="resCep"></span></p>
+      <p><strong>Logradouro:</strong> <span id="resLogradouro"></span></p>
+      <p><strong>Bairro:</strong> <span id="resBairro"></span></p>
+      <p><strong>Cidade:</strong> <span id="resCidade"></span></p>
+      <p><strong>Estado:</strong> <span id="resEstado"></span></p>
+    </div>
+  </section>
+
+  <section id="contato" class="secao">
+    <h2>Contato</h2>
+    <p>Veja meus códigos no <a href="https://github.com/GSantos02">GitHub</a> ou envie uma mensagem:</p>
+
+    <form id="formulario">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" placeholder="Seu nome">
+
+      <label for="email">E-mail</label>
+      <input type="text" id="email" placeholder="seu@email.com">
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" rows="4" placeholder="Digite sua mensagem"></textarea>
+
+      <p id="resposta"></p>
+      <button type="submit" class="botao-enviar">Enviar</button>
+    </form>
+
+    <h3>Mensagens enviadas</h3>
+    <ul id="listaMensagens"></ul>
+  </section>
+
+  <footer>
+    <p>© 2026 Gabriel</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
